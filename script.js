@@ -1,0 +1,2 @@
+function toggleTheme() { const html = document.documentElement; html.getAttribute('data-theme') === 'light'? html.removeAttribute('data-theme') : html.setAttribute('data-theme', 'light'); }
+function copyLink(babId, babTitle) { let currentUrl = window.location.href.split('#')[0] + '#' + babId; navigator.clipboard.writeText(currentUrl).then(() => { alert(Link ${babTitle} disalin! 📋); }); }
